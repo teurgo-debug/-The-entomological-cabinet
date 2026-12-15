@@ -1,0 +1,7 @@
+EL GABINETE ENTOMOLÓGICO — VERSIÓN FINAL
+
+Contenido: 105 fichas (70 escarabajos, 15 polillas, 10 mariposas y 10 libélulas).
+
+PUBLICACIÓN: subí index.html y la carpeta INSECTOS completa a la raíz del repositorio GitHub. Conservá exactamente los nombres de archivo y la estructura. En GitHub Pages seleccioná la rama main y la carpeta /(root).
+
+Las fotografías disponibles y correctamente identificadas están vinculadas a sus fichas; las especies sin fotografía identificable conservan la ilustración científica SVG como alternativa. Las láminas y fotografías complementarias permanecen en el archivo documental.
